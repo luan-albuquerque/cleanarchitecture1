@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "lu16aXIpdtVSNwYkAItiJ88xesXKBb7GdEmJgP1dss/ANjJ/IvxUbOUSiuzJa9mZbAXRrzUfqvOVYl2NxUHQKA==",
+  "dgSpecHash": "yWKKm2irODELgPO46mVhWFx/RtfCSNKy1oOjeGqtjcUQ/QNJcwqsSfe7TnauQd/SdOvkK0QUdOOVMtb2+Tbktg==",
   "success": true,
-  "projectFilePath": "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.Domain\\CleanArchitecture.Domain.csproj",
+  "projectFilePath": "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.Domain\\CleanArchitecture.Domain.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

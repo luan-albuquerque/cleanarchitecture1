@@ -8,4 +8,6 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = CleanArchitecture.Domain
-build_property.ProjectDir = D:\_Videos\_vda_qua\_clean\test\CleanArchitecture.Domain\
+build_property.ProjectDir = C:\Users\luan.albuquerque\Documents\LuanCode\cleanarchitecture1\CleanArchitecture.Domain\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 

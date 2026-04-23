@@ -1,24 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.WebAPI\\CleanArchitecture.WebAPI.csproj": {}
+    "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.WebAPI\\CleanArchitecture.WebAPI.csproj": {}
   },
   "projects": {
-    "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.Application\\CleanArchitecture.Application.csproj": {
+    "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.Application\\CleanArchitecture.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.Application\\CleanArchitecture.Application.csproj",
+        "projectUniqueName": "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.Application\\CleanArchitecture.Application.csproj",
         "projectName": "CleanArchitecture.Application",
-        "projectPath": "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.Application\\CleanArchitecture.Application.csproj",
-        "packagesPath": "C:\\Users\\Jose C. Macoratti\\.nuget\\packages\\",
-        "outputPath": "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.Application\\obj\\",
+        "projectPath": "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.Application\\CleanArchitecture.Application.csproj",
+        "packagesPath": "C:\\Users\\luan.albuquerque\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.Application\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "D:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\Jose C. Macoratti\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Users\\luan.albuquerque\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -26,15 +22,14 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.Domain\\CleanArchitecture.Domain.csproj": {
-                "projectPath": "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.Domain\\CleanArchitecture.Domain.csproj"
+              "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.Domain\\CleanArchitecture.Domain.csproj": {
+                "projectPath": "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.Domain\\CleanArchitecture.Domain.csproj"
               }
             }
           }
@@ -43,6 +38,11 @@
           "warnAsError": [
             "NU1605"
           ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
         }
       },
       "frameworks": {
@@ -82,25 +82,21 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.401\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.204\\RuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.Domain\\CleanArchitecture.Domain.csproj": {
+    "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.Domain\\CleanArchitecture.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.Domain\\CleanArchitecture.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.Domain\\CleanArchitecture.Domain.csproj",
         "projectName": "CleanArchitecture.Domain",
-        "projectPath": "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.Domain\\CleanArchitecture.Domain.csproj",
-        "packagesPath": "C:\\Users\\Jose C. Macoratti\\.nuget\\packages\\",
-        "outputPath": "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.Domain\\obj\\",
+        "projectPath": "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.Domain\\CleanArchitecture.Domain.csproj",
+        "packagesPath": "C:\\Users\\luan.albuquerque\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.Domain\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "D:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\Jose C. Macoratti\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Users\\luan.albuquerque\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -108,7 +104,6 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -121,6 +116,11 @@
           "warnAsError": [
             "NU1605"
           ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
         }
       },
       "frameworks": {
@@ -142,25 +142,21 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.401\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.204\\RuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.Persistence\\CleanArchitecture.Persistence.csproj": {
+    "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.Persistence\\CleanArchitecture.Persistence.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.Persistence\\CleanArchitecture.Persistence.csproj",
+        "projectUniqueName": "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.Persistence\\CleanArchitecture.Persistence.csproj",
         "projectName": "CleanArchitecture.Persistence",
-        "projectPath": "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.Persistence\\CleanArchitecture.Persistence.csproj",
-        "packagesPath": "C:\\Users\\Jose C. Macoratti\\.nuget\\packages\\",
-        "outputPath": "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.Persistence\\obj\\",
+        "projectPath": "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.Persistence\\CleanArchitecture.Persistence.csproj",
+        "packagesPath": "C:\\Users\\luan.albuquerque\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.Persistence\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "D:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\Jose C. Macoratti\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Users\\luan.albuquerque\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -168,15 +164,14 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.Application\\CleanArchitecture.Application.csproj": {
-                "projectPath": "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.Application\\CleanArchitecture.Application.csproj"
+              "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.Application\\CleanArchitecture.Application.csproj": {
+                "projectPath": "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.Application\\CleanArchitecture.Application.csproj"
               }
             }
           }
@@ -185,6 +180,11 @@
           "warnAsError": [
             "NU1605"
           ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
         }
       },
       "frameworks": {
@@ -220,25 +220,21 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.401\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.204\\RuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.WebAPI\\CleanArchitecture.WebAPI.csproj": {
+    "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.WebAPI\\CleanArchitecture.WebAPI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.WebAPI\\CleanArchitecture.WebAPI.csproj",
+        "projectUniqueName": "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.WebAPI\\CleanArchitecture.WebAPI.csproj",
         "projectName": "CleanArchitecture.WebAPI",
-        "projectPath": "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.WebAPI\\CleanArchitecture.WebAPI.csproj",
-        "packagesPath": "C:\\Users\\Jose C. Macoratti\\.nuget\\packages\\",
-        "outputPath": "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.WebAPI\\obj\\",
+        "projectPath": "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.WebAPI\\CleanArchitecture.WebAPI.csproj",
+        "packagesPath": "C:\\Users\\luan.albuquerque\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.WebAPI\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "D:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\Jose C. Macoratti\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Users\\luan.albuquerque\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -246,15 +242,14 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.Persistence\\CleanArchitecture.Persistence.csproj": {
-                "projectPath": "D:\\_Videos\\_vda_qua\\_clean\\test\\CleanArchitecture.Persistence\\CleanArchitecture.Persistence.csproj"
+              "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.Persistence\\CleanArchitecture.Persistence.csproj": {
+                "projectPath": "C:\\Users\\luan.albuquerque\\Documents\\LuanCode\\cleanarchitecture1\\CleanArchitecture.Persistence\\CleanArchitecture.Persistence.csproj"
               }
             }
           }
@@ -263,6 +258,11 @@
           "warnAsError": [
             "NU1605"
           ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
         }
       },
       "frameworks": {
@@ -297,7 +297,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.401\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.204\\RuntimeIdentifierGraph.json"
         }
       }
     }
